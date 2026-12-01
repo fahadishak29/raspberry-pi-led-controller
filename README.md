@@ -13,7 +13,6 @@ A single red LED controller written in MicroPython. Enter `1` in the Wokwi seria
 
 - `main.py` — MicroPython serial-command loop
 - `diagram.json` — circuit retrieved from the Wokwi project
-- `screenshots/simulation.png` — successful ON/OFF simulation screenshot
 
 ## Wokwi simulation
 
